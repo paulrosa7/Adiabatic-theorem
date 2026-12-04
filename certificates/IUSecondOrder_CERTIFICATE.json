@@ -1,0 +1,24 @@
+{
+  "caseId": "2026_06_iu_second_order",
+  "theorem": "Proposition prop:liu-second-order & Theorem thm:iu-second-order (Local/global O(1/T^2) expansion under LIU/IU + L^1 envelope)",
+  "source": "Rosa-Ruiz, Scandi, Alhambra — Adiabatic theorem for open systems",
+  "verdict": "CERTIFIED_CONDITIONAL",
+  "certifiedAt": "2026-11-28T15:38:00Z",
+  "toolchain": "Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)",
+  "gates": {
+    "gate1_analytical_audit": "PASS (GO — paper-intrinsic conditional L^1 envelope)",
+    "gate2_spec_sha256_lock": "PASS (rev=1, locked=true)",
+    "gate3_static_antislop_and_kernel_build": "PASS (0 findings, exitCode=0, clean axioms)",
+    "gate4_nonvacuity_witness": "PASS (D*=1, lam*=2, B_N=1 < C_N=e, T=2, s=1, L1norm k = 1 > 0)",
+    "gate5_independent_semantic_audit": "PASS_CONDITIONAL (measure-theoretic affine change of variables on L^1([0,inf)) + exact DB integral 2D*/lam*; operator-level expansion stated as explicit hypotheses)"
+  },
+  "axioms": {
+    "verified_target": ["propext", "Classical.choice", "Quot.sound"],
+    "verified_nonvacuity": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "sha256": {
+    "Spec.lean": "a985e8315b601608287b835cc36af0e87bf62452102ebdf78325c9707dbf0d5a",
+    "Verify.lean": "2471357568e425640eb25da792b3a7d133a1869b5bf7a7686bde2732ce403618",
+    "Proof.lean": "d5e8315550696712b0ff913f08a4aaece13f20931feb54e605a8402d097e7b3a"
+  }
+}

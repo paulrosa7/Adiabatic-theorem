@@ -1,0 +1,24 @@
+{
+  "caseId": "2026_09_ulm_local_adiabatic",
+  "theorem": "Theorem thm:ulm-local-adiabatic & Corollary cor:mixing-rates (Volume-independent local adiabatic theorem under K-restricted ULM and 4 explicit mixing regimes)",
+  "source": "Rosa-Ruiz, Scandi, Alhambra — Adiabatic theorem for open systems",
+  "verdict": "CERTIFIED_CONDITIONAL",
+  "certifiedAt": "2026-11-28T17:31:00Z",
+  "toolchain": "Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)",
+  "gates": {
+    "gate1_analytical_audit": "PASS (GO — 0 [FATAL] findings)",
+    "gate2_spec_sha256_lock": "PASS (rev=1, locked=true)",
+    "gate3_static_antislop_and_kernel_build": "PASS (0 findings, exitCode=0, zero warnings, clean axioms)",
+    "gate4_nonvacuity_witness": "PASS (2D witness simultaneously exercising Case 1 Ts>=tau, Case 2 Ts<tau, unified trajectory bound, and all 4 mixing functions)",
+    "gate5_independent_semantic_audit": "PASS_CONDITIONAL (Part B cor:mixing-rates proved unconditionally across all 4 regimes with exact finite-T constants and Filter.Tendsto to 0; Part A thm:ulm-local-adiabatic conditional on lem:local-freezing & K-ULM scalar decomposition hypotheses)"
+  },
+  "axioms": {
+    "verified_target": ["propext", "Classical.choice", "Quot.sound"],
+    "verified_nonvacuity": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "sha256": {
+    "Spec.lean": "e0ac4ea65ef4e26cfd3fed041982b9594588d0d497266ac2c1cb7b82cac1aa77",
+    "Verify.lean": "3608ec4a8a83c303e7cd31006a23f95a49b6838ab8e0f69b43160f9b6757a93b",
+    "Proof.lean": "9df6e4442a0f66779b7f2086c6a2a2a6008a1ce8cbf81408bd9acd5491ba5b63"
+  }
+}

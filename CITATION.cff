@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use or cite this Lean 4 formalization, please cite both the accompanying manuscript and this software/proof artifact."
+title: "Formal Lean 4 Proofs for 'Adiabatic theorem for open systems'"
+type: software
+version: 1.0.0
+date-released: 2026-12-04
+authors:
+  - family-names: "Rosa-Ruiz"
+    given-names: "Paul"
+    email: "paul.rosa@ift.csic.es"
+    orcid: "https://orcid.org/0009-0000-9555-5604"
+    affiliation: "Instituto de Física Teórica UAM/CSIC & QuARC-CSIC, Madrid, Spain"
+  - family-names: "Scandi"
+    given-names: "Matteo"
+    email: "matteo.scandi@csic.es"
+    orcid: "https://orcid.org/0000-0002-6395-3971"
+    affiliation: "Instituto de Física Teórica UAM/CSIC & QuARC-CSIC, Madrid, Spain"
+  - family-names: "Alhambra"
+    given-names: "Álvaro M."
+    email: "alvaro.alhambra@csic.es"
+    orcid: "https://orcid.org/0000-0002-5889-4022"
+    affiliation: "Instituto de Física Teórica UAM/CSIC & QuARC-CSIC, Madrid, Spain"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "Formal Verification"
+  - "Open Quantum Systems"
+  - "Adiabatic Theorem"
+  - "Lindbladian"
+  - "KMS Detailed Balance"
+  - "Pseudospectrum"
+  - "Lieb-Robinson Bounds"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "Adiabatic theorem for open systems"
+  authors:
+    - family-names: "Rosa-Ruiz"
+      given-names: "Paul"
+      orcid: "https://orcid.org/0009-0000-9555-5604"
+    - family-names: "Scandi"
+      given-names: "Matteo"
+      orcid: "https://orcid.org/0000-0002-6395-3971"
+    - family-names: "Alhambra"
+      given-names: "Álvaro M."
+      orcid: "https://orcid.org/0000-0002-5889-4022"
+  year: 2026

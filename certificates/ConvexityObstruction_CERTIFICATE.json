@@ -1,0 +1,24 @@
+{
+  "caseId": "2026_10_convexity_obstruction",
+  "theorem": "Remark rem:convexity-obstruction (Convexity obstruction for trace-ball local basins)",
+  "source": "Rosa-Ruiz, Scandi, Alhambra — Adiabatic theorem for open systems",
+  "verdict": "CERTIFIED_TRUE",
+  "certifiedAt": "2026-11-28T15:26:00Z",
+  "toolchain": "Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)",
+  "gates": {
+    "gate1_analytical_audit": "PASS (GO — Tier 1 unconditional)",
+    "gate2_spec_sha256_lock": "PASS (rev=1, locked=true)",
+    "gate3_static_antislop_and_kernel_build": "PASS (0 findings, exitCode=0, clean axioms)",
+    "gate4_nonvacuity_witness": "PASS (d=2 qubit depolarizing witness strictly outside eta0=1/2 ball and exceeding bound=1/4)",
+    "gate5_independent_semantic_audit": "PASS (100% unconditional over genuine Matrix (Fin d) (Fin d) C density matrices)"
+  },
+  "axioms": {
+    "verified_target": ["propext", "Classical.choice", "Quot.sound"],
+    "verified_nonvacuity": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "sha256": {
+    "Spec.lean": "32bfa41198a472347fc17e5dd526fb6284ad5a01d65406e6cc2c1fbdf95a03b0",
+    "Verify.lean": "3c295457a7e8765a6df29f22c27ec6481243adee976a890b4f93631d17e2e474",
+    "Proof.lean": "9872a25a6d60026ee570b20ff55ed08f1e4e663cef67f4166bc81780dcfd4831"
+  }
+}

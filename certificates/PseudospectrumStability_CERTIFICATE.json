@@ -1,0 +1,29 @@
+{
+  "caseId": "2026_11_ps_stability",
+  "theorem": "Proposition prop:ps-stability (Pseudospectrum at z=0 <=> global static stability of rho_s, Items 1-3: distance to singularity, Neumann stability ball, and physical GKSL susceptibility)",
+  "source": "Rosa-Ruiz, Scandi, Alhambra — Adiabatic theorem for open systems (Section 7.1)",
+  "verdict": "CERTIFIED_TRUE",
+  "certifiedAt": "2026-12-04T12:56:00Z",
+  "toolchain": "Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)",
+  "gates": {
+    "gate1_analytical_audit": "PASS (REPAIR_FIRST -> GO: enforced d >= 2 non-degeneracy and exact Item 2 trace-1 stationary operator + GKSL stationary density-matrix corollary)",
+    "gate2_spec_sha256_lock": "PASS (rev=1, locked=true)",
+    "gate3_static_antislop_and_kernel_build": "PASS (0 findings across 8 Lean files, exitCode=0, zero warnings, clean axioms)",
+    "gate4_nonvacuity_witness": "PASS (concrete d=2 non-normal thermal amplitude-damping GKSL Lindbladian, PosDef rho_s = diag(3/4, 1/4), L(I) != 0, concrete GKSL perturbation inside stability ball)",
+    "gate5_independent_semantic_audit": "PASS (100% unconditional Tier 1: variational Schatten-1 traceNorm, explicit IsGKSL, Hahn-Banach distance to singularity, Neumann Units.oneSub stability ball, unconditional HasDerivAt at 0, depolarizing GKSL jump operators, and spectral Jordan decomposition)"
+  },
+  "axioms": {
+    "verified_target": ["propext", "Classical.choice", "Quot.sound"],
+    "verified_nonvacuity": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "sha256": {
+    "Spec.lean": "dc714f8158e56b28cd93324c81382b8f9a159409f25a59248162bbcd83ce106f",
+    "Verify.lean": "2ea7a408831c5d1f536a6506edd802affe6dd8d72ba3f07510b06a9532d0d6ec",
+    "Proof.lean": "5c71c9ce7245fa5b3e4c5894861bcbf4a2769f69d4d12d75c031a2e2923b120e",
+    "Lemmas/TraceNorm.lean": "75c1cb780160db8f1bda53548bc399948c49fac67c0efdf8e6cc6c6e7bf5326f",
+    "Lemmas/Part1.lean": "48797e2b2f0097a9e446327fd2052fb4c798bdc00810f414ec0ee01d975ac36b",
+    "Lemmas/Part2.lean": "893e85e35096069006eec90023a64b193c2b51f41e9a0b951b1cba1c9a698694",
+    "Lemmas/Part3.lean": "49d085bc6c8b7b963d7cfa5eb0357bc959ad2b2c99370d64a1b54fa5dcf81d85",
+    "Lemmas/Witness.lean": "cd44d95a41a5e43b38e1f660282591ca6ed80a6c74e290d3584dc0882b9daab3"
+  }
+}

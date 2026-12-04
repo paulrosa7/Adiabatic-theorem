@@ -1,0 +1,24 @@
+{
+  "caseId": "2026_02_db_adiabatic",
+  "theorem": "Theorem thm:db-adiabatic (Exact O(1/T) and O(1/T^2) adiabatic bounds under KMS detailed balance)",
+  "source": "Rosa-Ruiz, Scandi, Alhambra — Adiabatic theorem for open systems",
+  "verdict": "CERTIFIED_CONDITIONAL",
+  "certifiedAt": "2026-11-28T15:27:30Z",
+  "toolchain": "Lean (version 4.16.0, x86_64-w64-windows-gnu, commit 128a1e6b0a82, Release)",
+  "gates": {
+    "gate1_analytical_audit": "PASS (GO — 0 [FATAL] findings)",
+    "gate2_spec_sha256_lock": "PASS (rev=1, locked=true)",
+    "gate3_static_antislop_and_kernel_build": "PASS (0 findings, exitCode=0, clean axioms)",
+    "gate4_nonvacuity_witness": "PASS (T=2, lam*=1, h*=1, non-commuting 2D operators, all 3 D_s terms > 0, exact exponential phi)",
+    "gate5_independent_semantic_audit": "PASS_CONDITIONAL (exact factor 3 in D_s, Gronwall moving-norm contraction, FTC-2 damped integral, 2D*/(T^2 lam*); KMS Lindbladian/ODE reductions stated as explicit hypotheses)"
+  },
+  "axioms": {
+    "verified_target": ["propext", "Classical.choice", "Quot.sound"],
+    "verified_nonvacuity": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "sha256": {
+    "Spec.lean": "a85c5ed7d5629828daa1eeae3a474d2b4dedaa545c014865227dadc0330d599c",
+    "Verify.lean": "8b51544edc7dbbd44392c1ea40c2f915b52b3e7618d9434cd3581e408f415601",
+    "Proof.lean": "615e26f67d19b626f9ff56946a4a57f8799f188b0815849a903da73d16509332"
+  }
+}
